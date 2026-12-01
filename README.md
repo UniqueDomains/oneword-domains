@@ -1,10 +1,10 @@
-# All One-Word Domains (~16,600,000)
+# All One-Word Domains (~17,300,000)
 
 **Looking for a name, not a file?** [Find the strongest domain still available for your business](https://unique.domains/?utm_source=github&utm_medium=referral&utm_campaign=repo_oneword_domains&utm_content=top_home).
 
 1,000 real one-word domain names, refreshed every night, with their status and, when known, the price to register or buy them, what they renew at and the registrar that quotes them. One line of pandas, no scraping, no key.
 
-Each word exists once on each ending. [The list behind this file](https://unique.domains/domains) holds ~16,600,000 names today; the file is a sample of it, in the list's own neutral order, not a ranking.
+Each word exists once on each ending. [The list behind this file](https://unique.domains/domains) holds ~17,300,000 names today; the file is a sample of it, in the list's own neutral order, not a ranking.
 
 Live page: [unique.domains/domains](https://unique.domains/domains?utm_source=github&utm_medium=referral&utm_campaign=repo_oneword_domains&utm_content=top_page)
 
@@ -30,6 +30,7 @@ The first 20 rows of the file, in the file's order.
 
 | domain              | status    | purchase_price | renewal_price | attractiveness | demand | length |
 | ------------------- | --------- | -------------- | ------------- | -------------- | ------ | ------ |
+| kneading.reisen     | available | $18.20         | $18.20        | high           | low    | 8      |
 | azur.watch          | available | $5.99          | $44.49        | medium         | low    | 4      |
 | ethernet.moi        | available | $27            | —             | high           | low    | 8      |
 | boldness.farm       | available | $30.20         | $30.20        | high           | low    | 8      |
@@ -49,7 +50,6 @@ The first 20 rows of the file, in the file's order.
 | pueblo.sale         | available | $7             | —             | medium         | low    | 6      |
 | csm.salon           | available | $45.74         | $45.74        | high           | low    | 3      |
 | substratum.sydney   | available | $42.15         | $42.15        | medium         | low    | 10     |
-| globalist.ooo       | available | —              | —             | high           | low    | 9      |
 
 ## What is in the data
 
@@ -68,7 +68,7 @@ Types and formats: [DATA_DICTIONARY.md](./DATA_DICTIONARY.md).
 
 ## Methodology
 
-- The files hold 1,000 rows of the ~16,600,000 names in the live list today.
+- The files hold 1,000 rows of the ~17,300,000 names in the live list today.
 - Every row is a one-word domain name.
 - Check a name before you act on it: a status or a price can change.
 - The live count marked with a tilde is estimated from a 2 percent page sample of the catalog and rounded to three significant digits; it moves between nights. The rows in the files are real rows.
