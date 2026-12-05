@@ -1,10 +1,10 @@
-# All One-Word Domains (~18,100,000)
+# All One-Word Domains (~18,200,000)
 
 **Looking for a name, not a file?** [Find the strongest domain still available for your business](https://unique.domains/?utm_source=github&utm_medium=referral&utm_campaign=repo_oneword_domains&utm_content=top_home).
 
 1,000 real one-word domain names, refreshed every night, with their status and, when known, the price to register or buy them, what they renew at and the registrar that quotes them. One line of pandas, no scraping, no key.
 
-Each word exists once on each ending. [The list behind this file](https://unique.domains/domains) holds ~18,100,000 names today; the file is a sample of it, in the list's own neutral order, not a ranking.
+Each word exists once on each ending. [The list behind this file](https://unique.domains/domains) holds ~18,200,000 names today; the file is a sample of it, in the list's own neutral order, not a ranking.
 
 Live page: [unique.domains/domains](https://unique.domains/domains?utm_source=github&utm_medium=referral&utm_campaign=repo_oneword_domains&utm_content=top_page)
 
@@ -22,34 +22,34 @@ df = pd.read_csv("https://raw.githubusercontent.com/UniqueDomains/oneword-domain
 print(df.head())
 ```
 
-Also on [Kaggle](https://www.kaggle.com/datasets/uniquedomains/all-one-word-domains).
+Also on <a href="https://www.kaggle.com/datasets/uniquedomains/all-one-word-domains"><img alt="Kaggle" src="https://img.shields.io/badge/Kaggle-20BEFF?logo=kaggle&logoColor=white"></a> <a href="https://huggingface.co/datasets/UniqueDomains/oneword-domains"><img alt="Hugging Face" src="https://img.shields.io/badge/Hugging%20Face-FFD21E?logo=huggingface&logoColor=black"></a>
 
 ## Sample rows
 
-The first 20 rows of the file, in the file's order.
+The first 20 names of the file in alphabetical order.
 
-| domain              | status    | purchase_price | renewal_price | attractiveness | demand | length |
-| ------------------- | --------- | -------------- | ------------- | -------------- | ------ | ------ |
-| kneading.reisen     | available | $18.20         | $18.20        | high           | low    | 8      |
-| azur.watch          | available | $5.99          | $44.49        | medium         | low    | 4      |
-| ethernet.moi        | available | $27            | —             | high           | low    | 8      |
-| boldness.farm       | available | $30.20         | $30.20        | high           | low    | 8      |
-| mazama.equipment    | available | $22.97         | $22.97        | medium         | low    | 6      |
-| headmaster.clothing | available | $32.99         | $32.99        | high           | low    | 10     |
-| ripen.click         | premium   | $72.65         | $103.70       | high           | low    | 5      |
-| catchers.group      | available | $25.99         | $25.99        | medium         | low    | 8      |
-| alphabetical.onl    | available | $5.49          | $23.49        | high           | low    | 12     |
-| fandango.im         | available | $4.18          | $6.73         | high           | low    | 8      |
-| manhood.nexus       | available | $14            | —             | high           | low    | 7      |
-| mhc.fyi             | premium   | $15.73         | $15.73        | high           | low    | 3      |
-| xlsx.delivery       | available | $6.75          | $61.99        | high           | medium | 4      |
-| wardens.sbs         | available | $1.88          | $19.49        | low            | low    | 7      |
-| skeptic.cooking     | available | $25.20         | $25.20        | high           | low    | 7      |
-| converters.hair     | available | $1.80          | $21.98        | medium         | low    | 10     |
-| impactful.care      | available | $20            | —             | high           | low    | 9      |
-| pueblo.sale         | available | $7             | —             | medium         | low    | 6      |
-| csm.salon           | available | $45.74         | $45.74        | high           | low    | 3      |
-| substratum.sydney   | available | $42.15         | $42.15        | medium         | low    | 10     |
+| domain                | status    | purchase_price | renewal_price | demand | length |
+| --------------------- | --------- | -------------- | ------------- | ------ | ------ |
+| aaj.sarl              | available | $5.38          | $5.38         | low    | 3      |
+| aav.voto              | available | $26.50         | —             | low    | 3      |
+| abbot.vodka           | available | $33.98         | $43.98        | low    | 5      |
+| absinthe.monster      | available | $1.50          | $21.98        | low    | 8      |
+| abstraction.you       | available | $18.31         | $18.31        | low    | 11     |
+| accessory.info        | resell    | —              | —             | low    | 9      |
+| accurate.gg           | resell    | —              | —             | low    | 8      |
+| ack.miami             | premium   | $47.20         | $21.24        | low    | 3      |
+| acronymise.red        | available | $8.48          | $18.83        | low    | 10     |
+| adj.cam               | available | $1.70          | $14.69        | low    | 3      |
+| advertise.talk        | premium   | $153.60        | $153.60       | low    | 9      |
+| advisors.organic      | available | $66.20         | $66.20        | low    | 8      |
+| aeolian.fail          | available | $38.99         | $38.99        | low    | 7      |
+| aeronautics.vacations | available | $30.20         | $30.20        | low    | 11     |
+| afl.forsale           | available | $13.98         | $47.48        | low    | 3      |
+| afterbay.uk           | available | $6.49          | $6.49         | low    | 8      |
+| aftergame.games       | available | $33.99         | $33.99        | low    | 9      |
+| agn.condos            | available | $58.99         | $58.99        | low    | 3      |
+| agreed.viajes         | available | $35.18         | $35.18        | low    | 6      |
+| agroecology.cam       | available | $8.99          | $17.49        | low    | 11     |
 
 ## What is in the data
 
@@ -68,7 +68,7 @@ Types and formats: [DATA_DICTIONARY.md](./DATA_DICTIONARY.md).
 
 ## Methodology
 
-- The files hold 1,000 rows of the ~18,100,000 names in the live list today.
+- The files hold 1,000 rows of the ~18,200,000 names in the live list today.
 - Every row is a one-word domain name.
 - Check a name before you act on it: a status or a price can change.
 - The live count marked with a tilde is estimated from a 2 percent page sample of the catalog and rounded to three significant digits; it moves between nights. The rows in the files are real rows.
