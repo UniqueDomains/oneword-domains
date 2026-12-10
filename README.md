@@ -1,10 +1,10 @@
-# All One-Word Domains (~20,100,000)
+# All One-Word Domains (~20,200,000)
 
 **Looking for a name, not a file?** [Find the strongest domain still available for your business](https://unique.domains/?utm_source=github&utm_medium=referral&utm_campaign=repo_oneword_domains&utm_content=top_home).
 
 1,000 real one-word domain names, refreshed every night, with their status and, when known, the price to register or buy them, what they renew at and the registrar that quotes them. One line of pandas, no scraping, no key.
 
-Each word exists once on each ending. [The list behind this file](https://unique.domains/domains) holds ~20,100,000 names today; the file is a sample of it, in the list's own neutral order, not a ranking.
+Each word exists once on each ending. [The list behind this file](https://unique.domains/domains) holds ~20,200,000 names today; the file is a sample of it, in the list's own neutral order, not a ranking.
 
 Live page: [unique.domains/domains](https://unique.domains/domains?utm_source=github&utm_medium=referral&utm_campaign=repo_oneword_domains&utm_content=top_page)
 
@@ -32,7 +32,6 @@ The first 20 names of the file in alphabetical order.
 | --------------------- | --------- | -------------- | ------------- | ------ | ------ |
 | aaj.sarl              | available | $5.38          | $5.38         | low    | 3      |
 | aav.voto              | available | $26.50         | —             | low    | 3      |
-| abbot.vodka           | available | $33.98         | $43.98        | low    | 5      |
 | abiogenetical.jetzt   | available | $18.83         | $18.83        | low    | 13     |
 | absinthe.monster      | available | $1.50          | $21.98        | low    | 8      |
 | abstraction.you       | available | $18.31         | $18.31        | low    | 11     |
@@ -47,9 +46,10 @@ The first 20 names of the file in alphabetical order.
 | aeronautics.vacations | available | $30.20         | $30.20        | low    | 11     |
 | afl.forsale           | available | $13.98         | $47.48        | low    | 3      |
 | afrolike.net          | available | $11.86         | $11.86        | low    | 8      |
-| aftergame.games       | available | $33.99         | $33.99        | low    | 9      |
+| aftergame.games       | available | $35            | $33.99        | low    | 9      |
 | agn.condos            | available | $68.98         | $80.98        | medium | 3      |
 | agreed.viajes         | available | $35.18         | $35.18        | low    | 6      |
+| agroecology.cam       | available | $8.99          | $17.49        | low    | 11     |
 
 ## What is in the data
 
@@ -68,7 +68,7 @@ Types and formats: [DATA_DICTIONARY.md](./DATA_DICTIONARY.md).
 
 ## Methodology
 
-- The files hold 1,000 rows of the ~20,100,000 names in the live list today.
+- The files hold 1,000 rows of the ~20,200,000 names in the live list today.
 - Every row is a one-word domain name.
 - Check a name before you act on it: a status or a price can change.
 - The live count marked with a tilde is estimated from a 2 percent page sample of the catalog and rounded to three significant digits; it moves between nights. The rows in the files are real rows.
