@@ -49,7 +49,7 @@ The first 20 names of the file in alphabetical order.
 | afrolike.net          | available | $11.86         | $11.86        | low    | 8      |
 | aftergame.games       | available | $35            | $33.99        | low    | 9      |
 | agn.condos            | available | $68.98         | $80.98        | medium | 3      |
-| agreed.viajes         | available | $35.18         | $35.18        | low    | 6      |
+| agreeance.ag          | available | $89.99         | $79.99        | low    | 9      |
 
 ## What is in the data
 
