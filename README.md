@@ -1,10 +1,10 @@
-# All One-Word Domains (~22,800,000)
+# All One-Word Domains (~23,000,000)
 
 **Looking for a name, not a file?** [Find the strongest domain still available for your business](https://unique.domains/?utm_source=github&utm_medium=referral&utm_campaign=repo_oneword_domains&utm_content=top_home).
 
 1,000 real one-word domain names, refreshed every night, with their status and, when known, the price to register or buy them, what they renew at and the registrar that quotes them. One line of pandas, no scraping, no key.
 
-Each word exists once on each ending. [The list behind this file](https://unique.domains/domains) holds ~22,800,000 names today; the file is a sample of it, in the list's own neutral order, not a ranking.
+Each word exists once on each ending. [The list behind this file](https://unique.domains/domains) holds ~23,000,000 names today; the file is a sample of it, in the list's own neutral order, not a ranking.
 
 Live page: [unique.domains/domains](https://unique.domains/domains?utm_source=github&utm_medium=referral&utm_campaign=repo_oneword_domains&utm_content=top_page)
 
@@ -31,7 +31,6 @@ The first 20 names of the file in alphabetical order.
 | domain                | status    | purchase_price | renewal_price | demand | length |
 | --------------------- | --------- | -------------- | ------------- | ------ | ------ |
 | aaj.sarl              | available | $5.38          | $5.38         | low    | 3      |
-| aav.voto              | available | $26.50         | —             | low    | 3      |
 | abiogenetical.jetzt   | available | $18.83         | $18.83        | low    | 13     |
 | abliteration.guide    | available | $33.32         | $33.32        | low    | 12     |
 | absinthe.monster      | available | $1.50          | $21.98        | low    | 8      |
@@ -39,7 +38,6 @@ The first 20 names of the file in alphabetical order.
 | accessory.info        | resell    | —              | —             | low    | 9      |
 | accurate.gg           | resell    | —              | —             | medium | 8      |
 | ack.miami             | premium   | $47.20         | $21.24        | low    | 3      |
-| acronymise.red        | available | $8.48          | $18.83        | low    | 10     |
 | adducin.digital       | available | $3             | —             | low    | 7      |
 | adj.cam               | available | $2.98          | $22.98        | medium | 3      |
 | advertise.talk        | premium   | $153.60        | $153.60       | low    | 9      |
@@ -50,6 +48,8 @@ The first 20 names of the file in alphabetical order.
 | aftergame.games       | available | $35            | $33.99        | low    | 9      |
 | agn.condos            | available | $68.98         | $80.98        | medium | 3      |
 | agreeance.ag          | available | $89.99         | $79.99        | low    | 9      |
+| agreed.viajes         | available | $35.18         | $35.18        | low    | 6      |
+| agroecology.cam       | available | $8.99          | $17.49        | low    | 11     |
 
 ## What is in the data
 
@@ -68,7 +68,7 @@ Types and formats: [DATA_DICTIONARY.md](./DATA_DICTIONARY.md).
 
 ## Methodology
 
-- The files hold 1,000 rows of the ~22,800,000 names in the live list.
+- The files hold 1,000 rows of the ~23,000,000 names in the live list.
 - Every row is a one-word domain name.
 - Check a name before you act on it: a status or a price can change.
 - The live count marked with a tilde is estimated from a 2 percent page sample of the catalog and rounded to three significant digits; it moves between nights. The rows in the files are real rows.
