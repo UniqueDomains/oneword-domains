@@ -1,10 +1,10 @@
-# All One-Word Domains (~24,300,000)
+# All One-Word Domains (~24,900,000)
 
 **Looking for a name, not a file?** [Find the strongest domain still available for your business](https://unique.domains/?utm_source=github&utm_medium=referral&utm_campaign=repo_oneword_domains&utm_content=top_home).
 
 1,000 real one-word domain names, refreshed every night, with their status and, when known, the price to register or buy them, what they renew at and the registrar that quotes them. One line of pandas, no scraping, no key.
 
-Each word exists once on each ending. [The list behind this file](https://unique.domains/domains) holds ~24,300,000 names today; the file is a sample of it, in the list's own neutral order, not a ranking.
+Each word exists once on each ending. [The list behind this file](https://unique.domains/domains) holds ~24,900,000 names today; the file is a sample of it, in the list's own neutral order, not a ranking.
 
 Live page: [unique.domains/domains](https://unique.domains/domains?utm_source=github&utm_medium=referral&utm_campaign=repo_oneword_domains&utm_content=top_page)
 
@@ -36,10 +36,10 @@ The first 20 names of the file in alphabetical order.
 | absinthe.monster      | available | $1.50          | $21.98        | low    | 8      |
 | accentuated.bet       | available | $13.50         | —             | low    | 11     |
 | accurate.gg           | resell    | —              | —             | medium | 8      |
+| accuse.info           | available | $5             | $29.49        | low    | 6      |
 | ack.miami             | premium   | $47.20         | $21.24        | low    | 3      |
 | acrose.live           | available | $3.49          | $38.99        | low    | 6      |
 | adducin.digital       | available | $3             | —             | low    | 7      |
-| adhesional.network    | available | $7.50          | —             | low    | 10     |
 | adj.cam               | available | $2.98          | $22.98        | medium | 3      |
 | advertise.talk        | premium   | $153.60        | $153.60       | low    | 9      |
 | advisors.organic      | available | $66.20         | $66.20        | low    | 8      |
@@ -68,7 +68,7 @@ Types and formats: [DATA_DICTIONARY.md](./DATA_DICTIONARY.md).
 
 ## Methodology
 
-- The files hold 1,000 rows of the ~24,300,000 names in the live list.
+- The files hold 1,000 rows of the ~24,900,000 names in the live list.
 - Every row is a one-word domain name.
 - Check a name before you act on it: a status or a price can change.
 - The live count marked with a tilde is estimated from a 2 percent page sample of the catalog and rounded to three significant digits; it moves between nights. The rows in the files are real rows.
