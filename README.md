@@ -32,7 +32,7 @@ The first 20 names of the file in alphabetical order.
 | --------------------- | --------- | -------------- | ------------- | ------ | ------ |
 | aaj.sarl              | available | $5.38          | $5.38         | low    | 3      |
 | abiogenetical.jetzt   | available | $18.83         | $18.83        | low    | 13     |
-| accentuated.bet       | available | $8.98          | $39.98        | low    | 11     |
+| accentuated.bet       | available | $22.20         | $22.20        | low    | 11     |
 | accurate.gg           | resell    | —              | —             | medium | 8      |
 | accuse.info           | available | $5             | $29.49        | low    | 6      |
 | ack.miami             | premium   | $47.20         | $21.24        | low    | 3      |
